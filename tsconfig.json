@@ -1,0 +1,42 @@
+{
+  "compilerOptions": {
+    /* File Layout */
+    "rootDir": "./src",
+    "outDir": "./dist",
+
+    /* Environment Settings */
+    "target": "esnext",
+    "module": "esnext",
+    "moduleResolution": "Bundler",
+    "types": ["node"],
+    
+    /* TypeORM Requirements */
+    "experimentalDecorators": true,
+    "emitDecoratorMetadata": true,
+
+    /* Other Outputs */
+    "sourceMap": true,
+    "declaration": true,
+    "declarationMap": true,
+
+    /* Stricter Typechecking Options */
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+    
+    /* Fix for "Property has no initializer" error */
+    "strictPropertyInitialization": false, 
+
+    /* Recommended Options */
+    "skipLibCheck": true,
+    "moduleDetection": "force",
+    "isolatedModules": true,
+    "jsx": "react-jsx",
+    "noUncheckedSideEffectImports": true,
+    
+    /* Allows for cleaner extensionless imports */
+    "verbatimModuleSyntax": false 
+  },
+  "include": ["src/**/*"],
+  "exclude": ["node_modules"]
+}
